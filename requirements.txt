@@ -1,0 +1,12 @@
+accelerate
+datasets
+faiss-cpu
+numpy
+pandas
+scikit-learn
+scipy
+sentence-transformers
+torch
+tqdm
+transformers
+vllm
